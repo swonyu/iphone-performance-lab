@@ -1,0 +1,611 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1FF5FC71E8F25F40C3AFF820 /* ProbeMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B5FCBC42E255123BC76154B /* ProbeMetrics.swift */; };
+		3159772A6CEEFDB7E208126D /* BatteryObservation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2CFD8833D1482E37E43C4D3 /* BatteryObservation.swift */; };
+		44366520633993BD31E0DE29 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 0621D0EE99C04DB734E20CEC /* InfoPlist.strings */; };
+		482FF6244F794A6866B18603 /* MetalIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5AB844D8B6F116FC3C53DD0 /* MetalIntegrationTests.swift */; };
+		5C91BA683ECAB8E3D13443A8 /* BatterySampler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89A03A82504136F4541DC349 /* BatterySampler.swift */; };
+		871B1148B2F8A8E7E627B08B /* MetricKitSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B32D8EC7F927E77DEDFCF76E /* MetricKitSnapshot.swift */; };
+		925C8033841593572B7B9268 /* BatteryEnduranceTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9964997B3D79153406CB5074 /* BatteryEnduranceTest.swift */; };
+		B763534F1D0CE48E7F0491D3 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 153B6E9855F95612FDBD6358 /* Localizable.strings */; };
+		C4527BE66976568E5ED5F596 /* PhonePerformanceLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B626D9C8380CD909A4A67A9 /* PhonePerformanceLab.swift */; };
+		CBA83674224403D490BEE979 /* GPUCounterReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D4111D8D7B11812831C02B /* GPUCounterReader.swift */; };
+		F653C97AEB14301855AB7629 /* PerformanceCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3931B83C7CE8816662117F6 /* PerformanceCoreTests.swift */; };
+		F6BB8E8C5D4FCA3B5CC259C3 /* GPUCounterInstrumentation.metal in Sources */ = {isa = PBXBuildFile; fileRef = 23BF7CAD64A975AA724DCCF6 /* GPUCounterInstrumentation.metal */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4E878259884CDB31808B43C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A54E66E791385EE84910F95E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C913572608C7DD7897997F19;
+			remoteInfo = PerformanceLab;
+		};
+		5B947595D6845EA1B28150DF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A54E66E791385EE84910F95E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C913572608C7DD7897997F19;
+			remoteInfo = PerformanceLab;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0084DEC5A24667ACE7FEB965 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		23BF7CAD64A975AA724DCCF6 /* GPUCounterInstrumentation.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = GPUCounterInstrumentation.metal; sourceTree = "<group>"; };
+		3624EE3FC1A41073E453477A /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
+		4C615A0BFF13B7CC4414053B /* PerformanceCoreTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PerformanceCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		56410219FEE5B1FD47EC1651 /* PerformanceLabUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PerformanceLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B5FCBC42E255123BC76154B /* ProbeMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProbeMetrics.swift; sourceTree = "<group>"; };
+		78177131C4F379805B81DD0B /* PerformanceLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PerformanceLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		89A03A82504136F4541DC349 /* BatterySampler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatterySampler.swift; sourceTree = "<group>"; };
+		8B626D9C8380CD909A4A67A9 /* PhonePerformanceLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhonePerformanceLab.swift; sourceTree = "<group>"; };
+		98648F2DE63F9371BCA5A7BE /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		9964997B3D79153406CB5074 /* BatteryEnduranceTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryEnduranceTest.swift; sourceTree = "<group>"; };
+		B32D8EC7F927E77DEDFCF76E /* MetricKitSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricKitSnapshot.swift; sourceTree = "<group>"; };
+		B5AB844D8B6F116FC3C53DD0 /* MetalIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalIntegrationTests.swift; sourceTree = "<group>"; };
+		C3931B83C7CE8816662117F6 /* PerformanceCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceCoreTests.swift; sourceTree = "<group>"; };
+		C4D4111D8D7B11812831C02B /* GPUCounterReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPUCounterReader.swift; sourceTree = "<group>"; };
+		D2CFD8833D1482E37E43C4D3 /* BatteryObservation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryObservation.swift; sourceTree = "<group>"; };
+		F93EFC847254BCCC8214C98B /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		04FB588820699997E09D3390 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4C615A0BFF13B7CC4414053B /* PerformanceCoreTests.xctest */,
+				78177131C4F379805B81DD0B /* PerformanceLab.app */,
+				56410219FEE5B1FD47EC1651 /* PerformanceLabUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		21F35C2BFA76499752E7EE2C /* PerformanceCore */ = {
+			isa = PBXGroup;
+			children = (
+				D2CFD8833D1482E37E43C4D3 /* BatteryObservation.swift */,
+				C4D4111D8D7B11812831C02B /* GPUCounterReader.swift */,
+				5B5FCBC42E255123BC76154B /* ProbeMetrics.swift */,
+			);
+			path = PerformanceCore;
+			sourceTree = "<group>";
+		};
+		32BCB8130B1366385B0ECD0B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				89A03A82504136F4541DC349 /* BatterySampler.swift */,
+				B32D8EC7F927E77DEDFCF76E /* MetricKitSnapshot.swift */,
+				8B626D9C8380CD909A4A67A9 /* PhonePerformanceLab.swift */,
+				0621D0EE99C04DB734E20CEC /* InfoPlist.strings */,
+				153B6E9855F95612FDBD6358 /* Localizable.strings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		73D1A936CE44919B7720C1B4 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				7F2D7A2C98D81FB562FB855C /* PerformanceCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		76402860C980ABE29437ACD7 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				21F35C2BFA76499752E7EE2C /* PerformanceCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		7F2D7A2C98D81FB562FB855C /* PerformanceCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				B5AB844D8B6F116FC3C53DD0 /* MetalIntegrationTests.swift */,
+				C3931B83C7CE8816662117F6 /* PerformanceCoreTests.swift */,
+			);
+			path = PerformanceCoreTests;
+			sourceTree = "<group>";
+		};
+		8CBBE6CDBF1E3CC1A2DE9EAC /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				23BF7CAD64A975AA724DCCF6 /* GPUCounterInstrumentation.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		AE48785F40DD0E42DC5FCEB9 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				9964997B3D79153406CB5074 /* BatteryEnduranceTest.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		F2D06FAAA74C1930B4CF68A9 = {
+			isa = PBXGroup;
+			children = (
+				32BCB8130B1366385B0ECD0B /* App */,
+				8CBBE6CDBF1E3CC1A2DE9EAC /* Shaders */,
+				76402860C980ABE29437ACD7 /* Sources */,
+				73D1A936CE44919B7720C1B4 /* Tests */,
+				AE48785F40DD0E42DC5FCEB9 /* UITests */,
+				04FB588820699997E09D3390 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5CB13C48369E6B1AA0E3B1B7 /* PerformanceLabUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FFCA23F277B64F24BCBA8AF /* Build configuration list for PBXNativeTarget "PerformanceLabUITests" */;
+			buildPhases = (
+				9519931DF914CD597487AD0D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A57EE307B031708931761C7B /* PBXTargetDependency */,
+			);
+			name = PerformanceLabUITests;
+			packageProductDependencies = (
+			);
+			productName = PerformanceLabUITests;
+			productReference = 56410219FEE5B1FD47EC1651 /* PerformanceLabUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C87EF39F5A69BFA78AD3C93E /* PerformanceCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6B27493C092D19E64B0EA98F /* Build configuration list for PBXNativeTarget "PerformanceCoreTests" */;
+			buildPhases = (
+				1D49F04435CD0BCF689CC4AA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5E110BF61961B2E4E8FE0703 /* PBXTargetDependency */,
+			);
+			name = PerformanceCoreTests;
+			packageProductDependencies = (
+			);
+			productName = PerformanceCoreTests;
+			productReference = 4C615A0BFF13B7CC4414053B /* PerformanceCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C913572608C7DD7897997F19 /* PerformanceLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 027B23B563092C88C97802E0 /* Build configuration list for PBXNativeTarget "PerformanceLab" */;
+			buildPhases = (
+				54F9F96D5453CF7566E1A89A /* Sources */,
+				16A8C9CBA64D3FE586846321 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PerformanceLab;
+			packageProductDependencies = (
+			);
+			productName = PerformanceLab;
+			productReference = 78177131C4F379805B81DD0B /* PerformanceLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A54E66E791385EE84910F95E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5CB13C48369E6B1AA0E3B1B7 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = C913572608C7DD7897997F19;
+					};
+					C87EF39F5A69BFA78AD3C93E = {
+						ProvisioningStyle = Automatic;
+					};
+					C913572608C7DD7897997F19 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 08E2D466C142F50A9328640A /* Build configuration list for PBXProject "PerformanceLab" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				en,
+			);
+			mainGroup = F2D06FAAA74C1930B4CF68A9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 04FB588820699997E09D3390 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C87EF39F5A69BFA78AD3C93E /* PerformanceCoreTests */,
+				C913572608C7DD7897997F19 /* PerformanceLab */,
+				5CB13C48369E6B1AA0E3B1B7 /* PerformanceLabUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		16A8C9CBA64D3FE586846321 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44366520633993BD31E0DE29 /* InfoPlist.strings in Resources */,
+				B763534F1D0CE48E7F0491D3 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D49F04435CD0BCF689CC4AA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				482FF6244F794A6866B18603 /* MetalIntegrationTests.swift in Sources */,
+				F653C97AEB14301855AB7629 /* PerformanceCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54F9F96D5453CF7566E1A89A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3159772A6CEEFDB7E208126D /* BatteryObservation.swift in Sources */,
+				5C91BA683ECAB8E3D13443A8 /* BatterySampler.swift in Sources */,
+				F6BB8E8C5D4FCA3B5CC259C3 /* GPUCounterInstrumentation.metal in Sources */,
+				CBA83674224403D490BEE979 /* GPUCounterReader.swift in Sources */,
+				871B1148B2F8A8E7E627B08B /* MetricKitSnapshot.swift in Sources */,
+				C4527BE66976568E5ED5F596 /* PhonePerformanceLab.swift in Sources */,
+				1FF5FC71E8F25F40C3AFF820 /* ProbeMetrics.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9519931DF914CD597487AD0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				925C8033841593572B7B9268 /* BatteryEnduranceTest.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5E110BF61961B2E4E8FE0703 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C913572608C7DD7897997F19 /* PerformanceLab */;
+			targetProxy = 4E878259884CDB31808B43C0 /* PBXContainerItemProxy */;
+		};
+		A57EE307B031708931761C7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C913572608C7DD7897997F19 /* PerformanceLab */;
+			targetProxy = 5B947595D6845EA1B28150DF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		0621D0EE99C04DB734E20CEC /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				98648F2DE63F9371BCA5A7BE /* ar */,
+				0084DEC5A24667ACE7FEB965 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		153B6E9855F95612FDBD6358 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				3624EE3FC1A41073E453477A /* ar */,
+				F93EFC847254BCCC8214C98B /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		24C66F0E971122901835AD88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Performance Lab";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.performance-lab";
+				PRODUCT_MODULE_NAME = PerformanceCore;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		27AB866A8D0F3FB0E637A1CC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.performance-lab.core-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PerformanceLab.app/PerformanceLab";
+			};
+			name = Release;
+		};
+		410747F6B553F64BCC0E9864 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.performance-lab.ui-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PerformanceLab;
+			};
+			name = Release;
+		};
+		63C37622C502EA95CA8D70F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6F58611BF0E7D9BCC1057147 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.performance-lab.ui-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = PerformanceLab;
+			};
+			name = Debug;
+		};
+		A0EBF2E09FF338BBBC1884FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.performance-lab.core-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PerformanceLab.app/PerformanceLab";
+			};
+			name = Debug;
+		};
+		AAC844FD4D516E6A18624390 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B56C0AE51405483626E76BED /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Performance Lab";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.performance-lab";
+				PRODUCT_MODULE_NAME = PerformanceCore;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		027B23B563092C88C97802E0 /* Build configuration list for PBXNativeTarget "PerformanceLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24C66F0E971122901835AD88 /* Debug */,
+				B56C0AE51405483626E76BED /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		08E2D466C142F50A9328640A /* Build configuration list for PBXProject "PerformanceLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63C37622C502EA95CA8D70F7 /* Debug */,
+				AAC844FD4D516E6A18624390 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6B27493C092D19E64B0EA98F /* Build configuration list for PBXNativeTarget "PerformanceCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0EBF2E09FF338BBBC1884FE /* Debug */,
+				27AB866A8D0F3FB0E637A1CC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6FFCA23F277B64F24BCBA8AF /* Build configuration list for PBXNativeTarget "PerformanceLabUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6F58611BF0E7D9BCC1057147 /* Debug */,
+				410747F6B553F64BCC0E9864 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A54E66E791385EE84910F95E /* Project object */;
+}
