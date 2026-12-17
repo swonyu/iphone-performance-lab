@@ -83,7 +83,8 @@ public struct BatteryObservation: Sendable {
         guard sample.uptime.isFinite, sample.uptime >= 0 else { throw .clockChanged }
         guard (0...1).contains(sample.level) else { throw .unavailable }
         guard sample.unplugged else { throw .connected }
-        guard sample.level > 0.20 else { throw .lowBattery }
+        // UIDevice supplies a Float. Its 20% reading widens to a value just above Double(0.20).
+        guard sample.level > Double(Float(0.20)) else { throw .lowBattery }
         guard sample.thermal.permitsWork else { throw .heat }
     }
 }

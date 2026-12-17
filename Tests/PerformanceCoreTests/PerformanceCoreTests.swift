@@ -47,6 +47,18 @@ final class PerformanceCoreTests: XCTestCase {
         }
     }
 
+    func testDeviceFloatAtTwentyPercentCannotStartOrExtendAnObservation() throws {
+        let limit: Float = 0.20
+        let low = reading(15, Double(limit))
+        XCTAssertThrowsError(try BatteryObservation(start: low)) {
+            XCTAssertEqual($0 as? ObservationStop, .lowBattery)
+        }
+        var sample = try BatteryObservation(start: reading(0, Double(limit.nextUp)))
+        sample.record(low)
+        XCTAssertEqual(sample.stopReason, .lowBattery)
+        XCTAssertEqual(sample.count, 1)
+    }
+
     func testRejectsUnknownBatteryAndEndsAtLimit() throws {
         XCTAssertThrowsError(try BatteryObservation(start: reading(0, -1)))
         var observation = try BatteryObservation(start: reading(10, 0.9))
